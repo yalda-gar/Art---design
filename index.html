@@ -6,13 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Art & Design | Couture Studio</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
   <header>
     <a href="#home" class="logo">ART & DESIGN</a>
-
     <nav>
       <a href="#home">Home</a>
       <a href="#about">About</a>
@@ -23,6 +23,8 @@
   </header>
 
   <main>
+
+    <!-- HOME -->
     <section id="home" class="hero">
       <p class="eyebrow">THE ART OF FASHION</p>
       <h1>Elegance is<br><span>an art.</span></h1>
@@ -33,16 +35,13 @@
       <a href="#gallery" class="button">EXPLORE COLLECTION</a>
     </section>
 
+    <!-- ABOUT -->
     <section id="about" class="about">
       <p class="eyebrow">OUR WORLD</p>
       <h2>Where creativity meets elegance.</h2>
-      <p>
-        Art & Design is a creative space inspired by fashion,
-        imagination and individuality. We believe every design
-        tells a story and every detail makes a difference.
-      </p>
     </section>
 
+    <!-- GALLERY -->
     <section id="gallery" class="gallery-section">
       <p class="eyebrow">THE COLLECTION</p>
       <h2>Fashion Inspiration</h2>
@@ -60,6 +59,7 @@
       </div>
     </section>
 
+    <!-- DRESS STUDIO -->
     <section id="studio" class="studio">
       <p class="eyebrow">YOUR CREATIVE SPACE</p>
       <h2>The Dress Studio</h2>
@@ -68,22 +68,70 @@
       </p>
 
       <div class="dress-box">
+
         <div id="dress-preview">
-          YOUR DREAM DRESS
+
+          <svg viewBox="0 0 300 380"
+               xmlns="http://www.w3.org/2000/svg"
+               role="img"
+               aria-label="Illustration of an elegant dress">
+
+            <!-- Dress straps -->
+            <path d="M118 30 L128 95 M182 30 L172 95"
+                  fill="none"
+                  stroke="#65445b"
+                  stroke-width="5"
+                  stroke-linecap="round"/>
+
+            <!-- ACTUAL DRESS FABRIC -->
+            <path id="dress-color"
+                  d="M128 82
+                     Q150 105 172 82
+                     L190 145
+                     Q205 175 225 220
+                     L270 345
+                     Q150 370 30 345
+                     L75 220
+                     Q95 175 110 145 Z"
+                  fill="#bd899b"
+                  stroke="#65445b"
+                  stroke-width="4"
+                  stroke-linejoin="round"/>
+
+            <!-- Waist detail -->
+            <path d="M105 145 Q150 160 195 145"
+                  fill="none"
+                  stroke="#65445b"
+                  stroke-width="3"/>
+
+            <!-- Dress folds -->
+            <path d="M120 175 Q105 250 85 335
+                     M150 165 L150 350
+                     M180 175 Q195 250 215 335"
+                  fill="none"
+                  stroke="#fffdfb"
+                  stroke-width="3"
+                  opacity="0.7"/>
+
+          </svg>
+
+          <p id="dress-name">Pink Dress</p>
         </div>
 
         <h3>Choose your colour</h3>
 
         <div class="colour-options">
-          <button onclick="changeDress('#bd899b')">Pink</button>
-          <button onclick="changeDress('#65445b')">Purple</button>
-          <button onclick="changeDress('#b89561')">Gold</button>
-          <button onclick="changeDress('#34323c')">Black</button>
-          <button onclick="changeDress('#d8c6b5')">Nude</button>
+          <button type="button" onclick="changeDress('#bd899b', 'Pink Dress')">Pink</button>
+          <button type="button" onclick="changeDress('#65445b', 'Purple Dress')">Purple</button>
+          <button type="button" onclick="changeDress('#b89561', 'Gold Dress')">Gold</button>
+          <button type="button" onclick="changeDress('#34323c', 'Black Dress')">Black</button>
+          <button type="button" onclick="changeDress('#d8c6b5', 'Nude Dress')">Nude</button>
         </div>
+
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section id="contact" class="contact">
       <p class="eyebrow">GET IN TOUCH</p>
       <h2>Let's create something beautiful.</h2>
@@ -95,6 +143,7 @@
         CONTACT US
       </a>
     </section>
+
   </main>
 
   <footer>
@@ -102,6 +151,5 @@
     <span>© 2026 Art & Design. All rights reserved.</span>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
